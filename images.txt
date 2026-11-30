@@ -1,2 +1,1 @@
-noby/buildkit:buildx-stable-1
-tonistiigi/binfmt:latest
+victoriametrics/victoria-logs:v1.54.0 
